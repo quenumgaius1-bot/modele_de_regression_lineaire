@@ -16,4 +16,4 @@ pip install -r requirement.txt
 Lancer le notebook 'projet1.ipynb'.
 
 ## Résultats
-Le modèle est évalué avec le coefficient R² et l'erreur quadratique moyenne (MSE).
+Le modèle est évalué avec le coefficient R² et l'erreur quadratique moyenne (MSE)."# mod-le_de_regression_lin-aire"  
